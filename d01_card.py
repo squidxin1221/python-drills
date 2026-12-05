@@ -9,7 +9,10 @@
 # 不用接任何零件，Thonny 右下角選 Local Python 3 就能跑。
 # 把這個檔案複製到作業 repo（python-drills）裡作答；做完 D05、D10 各 commit、push 一次（見 drills/README.md）。
 
-group = 3
-team = "守護小隊"
-members = 4
+=======
+group = 5
+team = "POPP"
+members = 2
 # TODO：印出「第 3 組：守護小隊」和「組員 4 人」
+print("第", group,"組", team, "組員", members)
+>>>>>>> dfd5aa8fc7551fdd37899fcfce5e3ae2c1365875
