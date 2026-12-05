@@ -14,13 +14,15 @@
 
 def magnitude(ax, ay, az):
     # TODO：回傳 (ax² + ay² + az²) 開根號
-    pass
+    return (ax**2 + ay**2 + az**2) ** 0.5
+
 
 def is_fall(peak, tilt):
     # TODO：兩個條件都成立才回傳 True（用 and）
-    pass
+    return peak > 2.5 and tilt > 60
+
 
 print("總加速度", round(magnitude(0.6, 0, 0.8), 2))
-print(is_fall(3.2, 85))   # 撞擊大、躺平
-print(is_fall(3.2, 10))   # 撞擊大、但還站著（例如被敲一下）
-print(is_fall(1.1, 85))   # 慢慢放倒，沒有撞擊
+print(is_fall(3.2, 85))  # 撞擊大、躺平
+print(is_fall(3.2, 10))  # 撞擊大、但還站著（例如被敲一下）
+print(is_fall(1.1, 85))  # 慢慢放倒，沒有撞擊
