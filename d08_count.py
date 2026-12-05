@@ -14,7 +14,12 @@
 readings = [1.0, 1.0, 0.9, 0.4, 0.3, 3.8, 2.1, 1.1, 1.0]
 TH = 2.0
 count = 0
+
 for i, m in enumerate(readings, 1):
     # TODO：超過 TH 就 count 加 1 並印出位置
-    pass
+    if m > TH:
+        count += 1
+        print("第", i, "筆：", m, "g")
+
 # TODO：印出總次數
+print("撞擊共", count, "次")
