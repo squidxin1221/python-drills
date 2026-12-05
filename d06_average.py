@@ -12,4 +12,12 @@
 
 readings = [1.0, 1.0, 0.9, 0.4, 0.3, 3.8, 2.1, 1.1, 1.0]
 total = 0
+
 # TODO：for 迴圈累加，再算平均
+for x in readings:
+    total += x
+
+avg = round(total / len(readings), 2)
+
+print("總和", round(total, 1))
+print("平均", avg)
