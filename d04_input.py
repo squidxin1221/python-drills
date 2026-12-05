@@ -10,6 +10,8 @@
 # 不用接任何零件，Thonny 右下角選 Local Python 3 就能跑。
 # 把這個檔案複製到作業 repo（python-drills）裡作答；做完 D05、D10 各 commit、push 一次（見 drills/README.md）。
 
-text = input("請輸入撞擊門檻（g）：")
-# TODO：把 text 轉成數字 th，再印出結果
-# 想一想：直接用 text * 2 會發生什麼事？
+text = input("請輸入撞擊門檻 (g)：")
+
+# TODO：把 text 轉成數字，再印出結果
+threshold = float(text)
+print("門檻設為", threshold, "，兩倍是", threshold * 2, "g")
