@@ -12,4 +12,8 @@
 # 把這個檔案複製到作業 repo（python-drills）裡作答；做完 D05、D10 各 commit、push 一次（見 drills/README.md）。
 
 readings = [1.0, 1.0, 0.9, 0.4, 0.3, 3.8, 2.1, 1.1, 1.0]
+
 # TODO：用 readings[0]、readings[-1]、len、max、min
+print("第一筆", readings[0], "，最後一筆", readings[-1])
+print("共", len(readings), "筆")
+print("最大", max(readings), "，最小", min(readings))
