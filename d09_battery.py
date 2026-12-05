@@ -14,4 +14,11 @@
 
 battery = 100
 hours = 0
+
 # TODO：while battery >= 20: ...
+while battery >= 20:
+    battery -= 7
+    hours += 1
+    print("第", hours, "小時：", battery, "%")
+
+print("撐了", hours, "小時就要充電")
