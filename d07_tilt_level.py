@@ -17,4 +17,10 @@
 angles = [10, 45, 80, 30, 61]
 for a in angles:
     # TODO：用 if / elif / else 分三級
-    pass
+    if a <= 30:
+        status = "站好"
+    elif a <= 60:
+        status = "傾斜"
+    else:
+        status = "倒下"
+    print(a, "°", status)
